@@ -1,0 +1,15 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+body { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #2980b9, #6dd5fa); padding: 20px; transition: background 0.5s; }
+.card { background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); width: 100%; max-width: 380px; border-radius: 20px; padding: 30px; text-align: center; color: #fff; box-shadow: 0 20px 40px rgba(0,0,0,0.2); }
+.search-row { display: flex; gap: 8px; margin-bottom: 20px; }
+.search-row input { flex: 1; padding: 12px; border: none; border-radius: 8px; font-size: 14px; outline: none; }
+.search-row button { padding: 0 16px; border: none; border-radius: 8px; background: rgba(255,255,255,0.3); color: #fff; cursor: pointer; font-size: 16px; }
+.city-name { font-size: 20px; font-weight: bold; margin-bottom: 6px; }
+.icon { font-size: 64px; margin-bottom: 6px; }
+.temperature { font-size: 48px; font-weight: 200; }
+.condition { font-size: 15px; margin-bottom: 16px; opacity: 0.9; }
+.extra-info { display: flex; justify-content: center; gap: 20px; font-size: 13px; margin-bottom: 20px; opacity: 0.9; }
+.forecast { display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.3); padding-top: 16px; }
+.forecast-day { text-align: center; font-size: 12px; }
+.forecast-day .icon-small { font-size: 22px; margin: 4px 0; }
+.disclaimer { font-size: 10px; opacity: 0.7; margin-top: 16px; }

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Previsão do Tempo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" id="card">
+    <div class="search-row">
+      <input type="text" id="city-input" placeholder="Digite uma cidade..." value="São Paulo">
+      <button id="search-btn">🔍</button>
+    </div>
+
+    <div class="current">
+      <p id="city-name" class="city-name"></p>
+      <div class="icon" id="weather-icon"></div>
+      <p id="temperature" class="temperature"></p>
+      <p id="condition" class="condition"></p>
+      <div class="extra-info">
+        <span>💧 <span id="humidity"></span>%</span>
+        <span>💨 <span id="wind"></span> km/h</span>
+      </div>
+    </div>
+
+    <div class="forecast" id="forecast"></div>
+    <p class="disclaimer">* Dados simulados aleatoriamente, apenas para fins didáticos.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
